@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-03T12:40:53.701Z",
+  "checkedAt": "2026-12-04T08:57:39.357Z",
   "roni": {
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
-    "retrievedAt": "2026-12-03T12:40:53.701Z",
+    "retrievedAt": "2026-12-04T08:57:39.357Z",
     "points": [
       {
         "season": "DJF",
@@ -4609,12 +4609,17 @@
         "season": "ASO",
         "year": 2026,
         "anomaly": 2.01
+      },
+      {
+        "season": "SON",
+        "year": 2026,
+        "anomaly": 2.15
       }
     ]
   },
   "probabilities": {
     "source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/",
-    "retrievedAt": "2026-12-03T12:40:53.701Z",
+    "retrievedAt": "2026-12-04T08:57:39.357Z",
     "issueMonth": "2026-11",
     "rows": [
       {
@@ -4676,12 +4681,12 @@
   "health": {
     "roni": {
       "ok": true,
-      "checkedAt": "2026-12-03T12:40:53.701Z",
+      "checkedAt": "2026-12-04T08:57:39.357Z",
       "error": null
     },
     "probabilities": {
       "ok": true,
-      "checkedAt": "2026-12-03T12:40:53.701Z",
+      "checkedAt": "2026-12-04T08:57:39.357Z",
       "error": null
     }
   }
