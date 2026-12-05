@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-05T03:40:59.209Z",
+  "generatedAt": "2026-12-05T13:26:50.669Z",
   "weather": {
     "fetchedAt": "2026-11-30T15:35:47.137Z",
     "validAt": "2026-11-30T15:30:00.000Z",
@@ -1926,25 +1926,25 @@
   },
   "health": {
     "ecmwf": {
-      "checkedAt": "2026-12-05T03:40:59.209Z",
+      "checkedAt": "2026-12-05T13:26:50.669Z",
       "lastSuccess": "2026-11-30T15:35:47.137Z",
       "ok": false,
       "error": "Impossible value: precipitation"
     },
     "era5": {
-      "checkedAt": "2026-12-05T03:40:59.209Z",
+      "checkedAt": "2026-12-05T13:26:50.669Z",
       "lastSuccess": "2026-12-05T03:40:59.209Z",
       "ok": true,
       "error": null
     },
     "nino34": {
-      "checkedAt": "2026-12-05T03:40:59.209Z",
+      "checkedAt": "2026-12-05T13:26:50.669Z",
       "lastSuccess": "2026-12-04T19:11:45.211Z",
       "ok": true,
       "error": null
     },
     "weather-details": {
-      "checkedAt": "2026-12-05T03:40:59.209Z",
+      "checkedAt": "2026-12-05T13:26:50.669Z",
       "lastSuccess": "2026-11-30T15:35:47.137Z",
       "ok": false,
       "error": "Detailed source refresh failed; retain original dated snapshot"
