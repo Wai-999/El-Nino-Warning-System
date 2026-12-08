@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T15:32:45.034Z",
+  "generatedAt": "2026-12-08T05:06:51.665Z",
   "weather": {
     "fetchedAt": "2026-12-06T22:49:33.624Z",
     "validAt": "2026-12-06T22:30:00.000Z",
@@ -1895,7 +1895,7 @@
     ]
   },
   "nino": {
-    "fetchedAt": "2026-12-06T22:49:33.624Z",
+    "fetchedAt": "2026-12-08T05:06:51.665Z",
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices",
     "months": [
       {
@@ -1926,25 +1926,25 @@
   },
   "health": {
     "ecmwf": {
-      "checkedAt": "2026-12-07T15:32:45.034Z",
+      "checkedAt": "2026-12-08T05:06:51.665Z",
       "lastSuccess": "2026-12-06T22:49:33.624Z",
       "ok": false,
       "error": "Impossible value: precipitation"
     },
     "era5": {
-      "checkedAt": "2026-12-07T15:32:45.034Z",
+      "checkedAt": "2026-12-08T05:06:51.665Z",
       "lastSuccess": "2026-12-05T03:40:59.209Z",
       "ok": false,
       "error": "fetch failed"
     },
     "nino34": {
-      "checkedAt": "2026-12-07T15:32:45.034Z",
-      "lastSuccess": "2026-12-06T22:49:33.624Z",
+      "checkedAt": "2026-12-08T05:06:51.665Z",
+      "lastSuccess": "2026-12-08T05:06:51.665Z",
       "ok": true,
       "error": null
     },
     "weather-details": {
-      "checkedAt": "2026-12-07T15:32:45.034Z",
+      "checkedAt": "2026-12-08T05:06:51.665Z",
       "lastSuccess": "2026-12-06T22:49:33.624Z",
       "ok": false,
       "error": "Detailed source refresh failed; retain original dated snapshot"
