@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-08T22:00:51.452Z",
+  "checkedAt": "2026-12-09T06:49:14.711Z",
   "series": {
     "oni": {
       "source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/",
-      "retrievedAt": "2026-12-08T22:00:51.452Z",
+      "retrievedAt": "2026-12-09T06:49:14.711Z",
       "points": [
         {
           "label": "DJF 1950",
@@ -6464,7 +6464,7 @@
     },
     "soi": {
       "source": "https://www.cpc.ncep.noaa.gov/data/indices/soi",
-      "retrievedAt": "2026-12-08T22:00:51.452Z",
+      "retrievedAt": "2026-12-09T06:49:14.711Z",
       "points": [
         {
           "label": "1951-01",
@@ -12847,7 +12847,7 @@
     },
     "mei": {
       "source": "https://psl.noaa.gov/enso/mei/data/meiv2.data",
-      "retrievedAt": "2026-12-08T22:00:51.452Z",
+      "retrievedAt": "2026-12-09T06:49:14.711Z",
       "points": [
         {
           "label": "DJ 1979",
@@ -16880,17 +16880,17 @@
   "health": {
     "oni": {
       "ok": true,
-      "checkedAt": "2026-12-08T22:00:51.452Z",
+      "checkedAt": "2026-12-09T06:49:14.711Z",
       "error": null
     },
     "soi": {
       "ok": true,
-      "checkedAt": "2026-12-08T22:00:51.452Z",
+      "checkedAt": "2026-12-09T06:49:14.711Z",
       "error": null
     },
     "mei": {
       "ok": true,
-      "checkedAt": "2026-12-08T22:00:51.452Z",
+      "checkedAt": "2026-12-09T06:49:14.711Z",
       "error": null
     }
   }
