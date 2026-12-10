@@ -1,22 +1,16 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T00:57:18.644Z",
+  "checkedAt": "2026-12-10T19:48:08.711Z",
   "enso": {
     "status": "El Niño Advisory",
-    "issuedAt": "2026-11-12T00:00:00.000Z",
-    "validUntil": "2026-12-10T23:59:59.000Z",
+    "issuedAt": "2026-12-10T00:00:00.000Z",
+    "validUntil": "2027-01-14T23:59:59.000Z",
     "source": {
       "name": "NOAA Climate Prediction Center",
       "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
-      "retrievedAt": "2026-12-10T00:57:18.644Z"
+      "retrievedAt": "2026-12-10T19:48:08.711Z"
     },
-    "outlook": {
-      "percent": 79,
-      "greaterThan": true,
-      "period": "January-March 2027",
-      "eventStrength": "strong-to-very-strong",
-      "periodRelation": "through"
-    },
+    "outlook": null,
     "kind": "official-assessment",
     "resolution": "Tropical Pacific; not a Myanmar forecast"
   },

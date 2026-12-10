@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T01:11:17.666Z",
+  "checkedAt": "2026-12-10T19:48:10.689Z",
   "roni": {
     "source": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
-    "retrievedAt": "2026-12-10T01:11:17.666Z",
+    "retrievedAt": "2026-12-10T19:48:10.689Z",
     "points": [
       {
         "season": "DJF",
@@ -4619,15 +4619,9 @@
   },
   "probabilities": {
     "source": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/",
-    "retrievedAt": "2026-12-10T01:11:17.666Z",
-    "issueMonth": "2026-11",
+    "retrievedAt": "2026-12-10T19:48:10.689Z",
+    "issueMonth": "2026-12",
     "rows": [
-      {
-        "season": "OND",
-        "laNina": 0,
-        "neutral": 0,
-        "elNino": 100
-      },
       {
         "season": "NDJ",
         "laNina": 0,
@@ -4649,44 +4643,50 @@
       {
         "season": "FMA",
         "laNina": 0,
-        "neutral": 2,
-        "elNino": 98
+        "neutral": 1,
+        "elNino": 99
       },
       {
         "season": "MAM",
         "laNina": 0,
-        "neutral": 20,
-        "elNino": 80
+        "neutral": 15,
+        "elNino": 85
       },
       {
         "season": "AMJ",
         "laNina": 1,
-        "neutral": 61,
-        "elNino": 38
+        "neutral": 58,
+        "elNino": 41
       },
       {
         "season": "MJJ",
-        "laNina": 13,
-        "neutral": 75,
-        "elNino": 12
+        "laNina": 12,
+        "neutral": 72,
+        "elNino": 16
       },
       {
         "season": "JJA",
-        "laNina": 33,
-        "neutral": 61,
-        "elNino": 6
+        "laNina": 35,
+        "neutral": 58,
+        "elNino": 7
+      },
+      {
+        "season": "JAS",
+        "laNina": 51,
+        "neutral": 44,
+        "elNino": 5
       }
     ]
   },
   "health": {
     "roni": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:11:17.666Z",
+      "checkedAt": "2026-12-10T19:48:10.689Z",
       "error": null
     },
     "probabilities": {
       "ok": true,
-      "checkedAt": "2026-12-10T01:11:17.666Z",
+      "checkedAt": "2026-12-10T19:48:10.689Z",
       "error": null
     }
   }
